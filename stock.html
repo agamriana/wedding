@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | SITTA - Universitas Terbuka</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body class="dashboard-body">
+  
+<!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <img src="assets/logo-ut.svg" alt="Logo UT" class="sidebar-logo" />
+      <h2>SITTA</h2>
+    </div>
+    <nav>
+      <ul>
+          <li ><a href="dashboard.html">🏠 Informasi Bahan Ajar</a></li>
+          <li><a href="tracking.html">📦 Tracking Pengiriman</a></li>
+          <li class="active"><a href="stock.html">📊 Laporan</a></li>
+        </ul>
+    </nav>
+    <button id="logoutBtn" class="logout-btn">Keluar</button>
+  </aside>
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="header">
+      <h1>Data Stock Barang</h1>
+      <div class="user-info">Admin Gudang</div>
+    </div>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Total Barang</h3>
+        <p>125</p>
+      </div>
+      <div class="card">
+        <h3>Stok Rendah</h3>
+        <p>8</p>
+      </div>
+      <div class="card">
+        <h3>Jenis Barang</h3>
+        <p>27</p>
+      </div>
+    </section>
+
+    <section class="table-section">
+      <h2>Detail Stok Barang</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID Barang</th>
+            <th>Nama Barang</th>
+            <th>Kategori</th>
+            <th>Jumlah</th>
+            <th>Kondisi</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>STK-001</td>
+            <td>Proyektor Epson</td>
+            <td>Elektronik</td>
+            <td>10</td>
+            <td><span class="status good">Baik</span></td>
+            <td><button class="action-btn edit">✏️</button> <button class="action-btn delete">🗑️</button></td>
+          </tr>
+          <tr>
+            <td>STK-002</td>
+            <td>Kabel HDMI</td>
+            <td>Aksesoris</td>
+            <td>3</td>
+            <td><span class="status low">Perlu Tambah</span></td>
+            <td><button class="action-btn edit">✏️</button> <button class="action-btn delete">🗑️</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+</body>
+</html>
